@@ -6,18 +6,18 @@
         "ext-dom": "*",
         "ext-openssl": "*",
         "ext-simplexml": "*",
-        "psr/log": "^1.0.1",
-        "symfony/security-bundle": "^5",
-        "symfony/flex": "^1 || ^2",
-        "firebase/php-jwt": "^6.10"
+        "psr/log": "^1.0.1 || ^2.0 || ^3.0",
+        "symfony/security-bundle": "^7.4",
+        "symfony/flex": "^2",
+        "firebase/php-jwt": "^6.10 || ^7.0",
+        "php": ">=8.2"
     },
     "require-dev": {
-        "islandora/crayfish-commons": "^3 || ^4",
+        "phpunit/phpunit": "^11.5",
+        "phpspec/prophecy-phpunit": "^2.3",
         "mikey179/vfsstream": "^1.6",
-        "phpspec/prophecy-phpunit": "^2.0",
-        "sebastian/phpcpd": "^6.0",
         "squizlabs/php_codesniffer": "^3.0",
-        "symfony/phpunit-bridge": "^5"
+        "islandora/crayfish-commons": "dev-SEC-3109-symfony-7.4"
     },
     "autoload": {
         "psr-4": {
@@ -44,15 +44,21 @@
         "symfony/symfony": "*"
     },
     "extra": {
-      "symfony": {
-          "allow-contrib": true,
-          "require": "5.4.*"
-      }
+        "symfony": {
+            "allow-contrib": true,
+            "require": "7.4.*"
+        }
     },
     "license": "MIT",
     "config": {
         "allow-plugins": {
             "symfony/flex": true
         }
-    }
+    },
+    "repositories": [
+        {
+            "type": "git",
+            "url": "https://github.com/discoverygarden/Crayfish-Commons.git"
+        }
+    ]
 }

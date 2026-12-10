@@ -51,7 +51,7 @@ class JwtAuthenticatorTest extends AbstractAuthenticatorTest
     public function testAuthenticationFailure()
     {
         $request = $this->prophesize(Request::class)->reveal();
-        $exception = $this->prophesize(AuthenticationException::class)->reveal();
+        $exception = new AuthenticationException();
 
         $response = $this->simpleAuth->onAuthenticationFailure($request, $exception);
         $this->assertEquals(403, $response->getStatusCode());
@@ -131,7 +131,7 @@ class JwtAuthenticatorTest extends AbstractAuthenticatorTest
         $this->assertTrue($this->headerTokenHelper($data));
     }
 
-    public function missingClaimProvider() : array
+    public static function missingClaimProvider() : array
     {
         return [
             ['webid'],
