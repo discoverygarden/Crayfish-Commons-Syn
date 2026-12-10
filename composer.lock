@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b4a1d45b3f17ec21138843c9cac1ec4d",
+    "content-hash": "a6b47563d24a3719ed1b544dd0f3c470",
     "packages": [
         {
             "name": "firebase/php-jwt",
@@ -3365,12 +3365,6 @@
                 "url": "https://github.com/discoverygarden/Crayfish-Commons.git",
                 "reference": "e3ae5bbecf0aa2e99754cdd03d28adba1f596f1e"
             },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/discoverygarden/Crayfish-Commons/zipball/e3ae5bbecf0aa2e99754cdd03d28adba1f596f1e",
-                "reference": "e3ae5bbecf0aa2e99754cdd03d28adba1f596f1e",
-                "shasum": ""
-            },
             "require": {
                 "islandora/chullo": "^2.0",
                 "php": ">=8.2",
@@ -3430,8 +3424,7 @@
             "description": "Shared code amongst Islandora Crayfish microservices",
             "homepage": "https://github.com/Islandora/Crayfish-Commons",
             "support": {
-                "issues": "https://github.com/Islandora/documentation/issues",
-                "source": "https://github.com/discoverygarden/Crayfish-Commons/tree/SEC-3109-symfony-7.4"
+                "issues": "https://github.com/Islandora/documentation/issues"
             },
             "time": "2026-12-10T20:58:15+00:00"
         },
