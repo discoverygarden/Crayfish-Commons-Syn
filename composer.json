@@ -17,7 +17,7 @@
         "phpspec/prophecy-phpunit": "^2.3",
         "mikey179/vfsstream": "^1.6",
         "squizlabs/php_codesniffer": "^3.0",
-        "islandora/crayfish-commons": "@dev"
+        "islandora/crayfish-commons": "dev-SEC-3109-symfony-7.4"
     },
     "autoload": {
         "psr-4": {
@@ -55,9 +55,10 @@
             "symfony/flex": true
         }
     },
-    "repositories": [{
-        "name": "commons",
-        "type": "path",
-        "url": "../commons"
-    }]
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/discoverygarden/Crayfish-Commons.git"
+        }
+    ]
 }
